@@ -1,0 +1,7 @@
+print("my personal goals")
+name = input ("enter your name: ")
+goal = input ("enter your personal goals: ")
+time = input ("how much time will you spend on your goal: ")
+print("Name:", name)
+print("goal:", goal)
+print("time:", time)
